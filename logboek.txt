@@ -44,3 +44,4 @@
 2026-11-28 18:42:36  NVDA Positief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound
 2026-11-28 18:42:38  TSLA Positief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?
 2026-11-28 18:42:38  TSLA Negatief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn
+2026-11-28 23:57:33  Bot gestart
