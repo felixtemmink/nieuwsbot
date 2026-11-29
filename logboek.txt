@@ -49,3 +49,6 @@
 2026-11-29 13:35:33  Bot gestart
 2026-11-29 13:35:34  NVDA Negatief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | Musk: Super Intelligent AI “Eliminates Any Company’s Software Advantage.” That’s a Warning for Nvidia’s CUDA Moat
 2026-11-29 13:35:35  AMZN Positief | sinds nieuws -0.2% (beurs dicht) | te laat: nee | Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk
+2026-11-29 21:52:59  Bot gestart
+2026-11-29 21:53:00  NVDA Positief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week
+2026-11-29 21:53:01  NVDA Positief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.
