@@ -52,3 +52,5 @@
 2026-11-29 21:52:59  Bot gestart
 2026-11-29 21:53:00  NVDA Positief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week
 2026-11-29 21:53:01  NVDA Positief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.
+2026-11-30 03:23:42  Bot gestart
+2026-11-30 03:23:44  NVDA Positief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus
