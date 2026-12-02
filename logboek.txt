@@ -71,3 +71,10 @@
 2026-12-01 19:09:52  GOOGL Positief | sinds nieuws +0.4% | te laat: nee | Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
 2026-12-01 19:09:52  GOOGL Positief | sinds nieuws +0.8% | te laat: nee | What Is Behind Alphabet Stock's Monday Jump?
 2026-12-01 19:09:53  AVGO Positief | sinds nieuws +0.7% | te laat: nee | Broadcom Stock Jumps on Potential New Google Chip Win Through 2031
+2026-12-02 16:08:21  Bot gestart
+2026-12-02 16:08:23  NVDA Negatief | sinds nieuws +0.1% | te laat: nee | Your Nvidia Loss: Sell For The Write-Off Or Wait?
+2026-12-02 16:08:23  NVDA Negatief | sinds nieuws -3.7% | te laat: ja | Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq
+2026-12-02 16:08:23  AAPL Positief | sinds nieuws -0.1% | te laat: nee | Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered
+2026-12-02 16:08:24  MSFT Negatief | sinds nieuws +0.1% | te laat: nee | If OpenAI Shrinks, “Microsoft’s Screwed,” Warns Ed Zitron. OpenAI Now Projects $45 Billion of Cash Burn
+2026-12-02 16:08:24  AMZN Positief | sinds nieuws -0.1% | te laat: nee | Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model
+2026-12-02 16:08:25  TSLA Positief | sinds nieuws +0.4% | te laat: nee | Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays
