@@ -78,3 +78,6 @@
 2026-12-02 16:08:24  MSFT Negatief | sinds nieuws +0.1% | te laat: nee | If OpenAI Shrinks, “Microsoft’s Screwed,” Warns Ed Zitron. OpenAI Now Projects $45 Billion of Cash Burn
 2026-12-02 16:08:24  AMZN Positief | sinds nieuws -0.1% | te laat: nee | Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model
 2026-12-02 16:08:25  TSLA Positief | sinds nieuws +0.4% | te laat: nee | Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays
+2026-12-03 18:17:30  Bot gestart
+2026-12-03 18:17:31  NVDA Negatief | sinds nieuws -0.1% | te laat: nee | Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation
+2026-12-03 18:17:32  AMZN Positief | sinds nieuws +0.9% | te laat: nee | Jeff Bezos sends strong signal to Amazon stock investors
