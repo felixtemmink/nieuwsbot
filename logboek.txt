@@ -81,3 +81,7 @@
 2026-12-03 18:17:30  Bot gestart
 2026-12-03 18:17:31  NVDA Negatief | sinds nieuws -0.1% | te laat: nee | Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation
 2026-12-03 18:17:32  AMZN Positief | sinds nieuws +0.9% | te laat: nee | Jeff Bezos sends strong signal to Amazon stock investors
+2026-12-04 10:12:48  Bot gestart
+2026-12-04 10:12:50  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs
+2026-12-04 10:12:50  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | European shares slip as AI doubts and Nvidia grilling snap six-day streak
+2026-12-04 10:12:50  AAPL Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push
