@@ -85,3 +85,13 @@
 2026-12-04 10:12:50  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs
 2026-12-04 10:12:50  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | European shares slip as AI doubts and Nvidia grilling snap six-day streak
 2026-12-04 10:12:50  AAPL Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push
+2026-12-04 19:04:03  Bot gestart
+2026-12-04 19:04:05  NVDA Negatief | sinds nieuws -0.0% | te laat: nee | Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off
+2026-12-04 19:04:05  MSFT Negatief | sinds nieuws -0.3% | te laat: nee | Microsoft Stock Was Dodging the AI Selloff. Not Anymore.
+2026-12-04 19:04:06  AMZN Negatief | sinds nieuws -0.4% | te laat: nee | Amazon cuts hundreds more jobs, hits popular reading platform
+2026-12-04 19:04:06  AMZN Negatief | sinds nieuws -0.5% | te laat: nee | Amazon Claims Bill Backed by NYC Mayor Mamdani ‘Threatens’ 5,000 Jobs After Warning Customers of $5 Fee
+2026-12-04 19:04:06  AMZN Negatief | sinds nieuws -0.7% | te laat: nee | Amazon retail division sees job cuts, again
+2026-12-04 19:04:07  GOOGL Negatief | sinds nieuws -0.7% | te laat: nee | TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”
+2026-12-04 19:04:07  META Positief | sinds nieuws +0.1% | te laat: nee | How To Protect Meta Stock Gains In Your Savings
+2026-12-04 19:04:08  TSLA Negatief | sinds nieuws -0.6% | te laat: nee | Tesla Falls 3% as Chair Says No SpaceX Merger Yet: “We Cannot Guarantee That We Will”
+2026-12-04 19:04:08  AVGO Negatief | sinds nieuws -0.0% | te laat: nee | Broadcom Sinks 9% as Report Says OpenAI’s Revenue Stalled at $50 Billion
