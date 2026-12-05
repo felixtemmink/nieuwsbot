@@ -95,3 +95,8 @@
 2026-12-04 19:04:07  META Positief | sinds nieuws +0.1% | te laat: nee | How To Protect Meta Stock Gains In Your Savings
 2026-12-04 19:04:08  TSLA Negatief | sinds nieuws -0.6% | te laat: nee | Tesla Falls 3% as Chair Says No SpaceX Merger Yet: “We Cannot Guarantee That We Will”
 2026-12-04 19:04:08  AVGO Negatief | sinds nieuws -0.0% | te laat: nee | Broadcom Sinks 9% as Report Says OpenAI’s Revenue Stalled at $50 Billion
+2026-12-05 01:53:07  Bot gestart
+2026-12-05 01:53:09  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
+2026-12-05 01:53:09  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs
+2026-12-05 01:53:09  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus
+2026-12-05 01:53:10  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Nvidia Stock Drops Further on 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic.
