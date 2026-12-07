@@ -108,3 +108,7 @@
 2026-12-06 14:35:09  Bot gestart
 2026-12-06 22:28:59  Bot gestart
 2026-12-06 22:29:00  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.
+2026-12-07 03:50:32  Bot gestart
+2026-12-07 03:50:33  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus
+2026-12-07 03:50:34  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments
+2026-12-07 03:50:34  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief
