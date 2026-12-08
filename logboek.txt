@@ -126,3 +126,12 @@
 2026-12-08 03:20:03  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards
 2026-12-08 03:20:03  MSFT Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors
 2026-12-08 03:20:04  TSLA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Elon Musk sends strong signal to Tesla and SpaceX stock investors
+2026-12-08 14:28:12  Bot gestart
+2026-12-08 14:28:13  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer.
+2026-12-08 14:28:13  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Nvidia Is Now 2026’s Worst Chip Stock While Micron Races Ahead. Nvidia’s Earnings Don’t Explain Its Fall
+2026-12-08 14:28:13  MSFT Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents
+2026-12-08 14:28:13  MSFT Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | OpenAI’s “Shot Clock” Is Winding Down as Its Annualized Revenue Stalls at $50 Billion. That’s a Big Problem for Microsoft
+2026-12-08 14:28:14  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla To $140? A Typical Sell-Off Stops Near $300
+2026-12-08 14:28:14  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla Sinks 11% in a Week as SpaceX Talks End. Baird’s Ben Kallo: “I Don’t Think It’s Over Yet”
+2026-12-08 14:28:14  TSLA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus
+2026-12-08 14:28:14  ASML Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales
