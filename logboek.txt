@@ -140,3 +140,8 @@
 2026-12-09 01:16:46  MSFT Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing
 2026-12-09 01:16:47  TSLA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)
 2026-12-09 01:16:47  AVGO Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?
+2026-12-09 12:42:30  Bot gestart
+2026-12-09 12:42:32  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street
+2026-12-09 12:42:33  META Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising
+2026-12-09 12:42:34  TSLA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month
+2026-12-09 12:42:34  JPM Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Is JPMorgan Diversified Return International Equity ETF (JPIN) a Strong ETF Right Now?
