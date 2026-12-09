@@ -135,3 +135,8 @@
 2026-12-08 14:28:14  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla Sinks 11% in a Week as SpaceX Talks End. Baird’s Ben Kallo: “I Don’t Think It’s Over Yet”
 2026-12-08 14:28:14  TSLA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus
 2026-12-08 14:28:14  ASML Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales
+2026-12-09 01:16:43  Bot gestart
+2026-12-09 01:16:45  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline
+2026-12-09 01:16:46  MSFT Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing
+2026-12-09 01:16:47  TSLA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)
+2026-12-09 01:16:47  AVGO Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?
