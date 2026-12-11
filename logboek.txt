@@ -165,3 +165,5 @@
 2026-12-10 17:00:51  AVGO Negatief | sinds nieuws -1.0% | te laat: nee | Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns
 2026-12-10 17:00:51  AVGO Negatief | sinds nieuws -3.0% | te laat: nee | Broadcom Stock Gets a Double Wall Street Warning
 2026-12-10 17:00:51  AVGO Positief | sinds nieuws +3.3% | te laat: ja | Broadcom Q4 Earnings Beat on AI Chip and Software Strength
+2026-12-11 09:00:29  Bot gestart
+2026-12-11 09:00:32  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Nvidia shares test post-Huang departure lows as AI fears mount
