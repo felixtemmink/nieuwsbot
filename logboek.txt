@@ -167,3 +167,8 @@
 2026-12-10 17:00:51  AVGO Positief | sinds nieuws +3.3% | te laat: ja | Broadcom Q4 Earnings Beat on AI Chip and Software Strength
 2026-12-11 09:00:29  Bot gestart
 2026-12-11 09:00:32  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Nvidia shares test post-Huang departure lows as AI fears mount
+2026-12-12 02:24:48  Bot gestart
+2026-12-12 02:24:50  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff
+2026-12-12 02:24:50  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests.
+2026-12-12 02:24:50  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Is Google's Pain Meta's Gain?
+2026-12-12 02:24:51  AVGO Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips
