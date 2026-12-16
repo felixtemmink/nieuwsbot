@@ -202,3 +202,14 @@
 2026-12-16 15:01:40  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Why Google and Meta’s Cloud Deals Set Up an Oracle Surge in 2027
 2026-12-16 15:01:41  TSLA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla Stock Rises on Major EU Breakthrough Across 27 Countries
 2026-12-16 15:01:41  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | ‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn
+2026-12-16 23:09:42  Bot gestart
+2026-12-16 23:09:43  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | New York Attorney General Letitia James opened probe into Nvidia
+2026-12-16 23:09:44  AAPL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Micron Stock Jumps On $8.5 Billion Apple Supply Deal
+2026-12-16 23:09:44  AAPL Negatief | sinds nieuws +0.3% (beurs dicht) | te laat: nee | Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028
+2026-12-16 23:09:44  AAPL Negatief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Apple Stocks Move Lower as First Houston-Built Mac Minis Ship to Customers
+2026-12-16 23:09:45  AAPL Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Sandisk Surges 12% Alongside Micron’s Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago
+2026-12-16 23:09:45  AMZN Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | STMicroelectronics Soars 10% on Second Multibillion-Dollar Amazon Laser Deal: “The Only Semiconductor Player Globally”
+2026-12-16 23:09:45  AMZN Negatief | sinds nieuws +0.2% (beurs dicht) | te laat: nee | Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants
+2026-12-16 23:09:46  AMZN Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal?
+2026-12-16 23:09:46  GOOGL Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Alphabet Just Landed Its First On-Site Quantum Computer Customer. Here's Why That Matters for Investors in This Market Sell-Off.
+2026-12-16 23:09:47  AVGO Positief | sinds nieuws +0.3% (beurs dicht) | te laat: nee | ‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally
