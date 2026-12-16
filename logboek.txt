@@ -193,3 +193,12 @@
 2026-12-16 03:55:55  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed
 2026-12-16 03:55:55  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?
 2026-12-16 03:55:56  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales
+2026-12-16 15:01:38  Bot gestart
+2026-12-16 15:01:39  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)
+2026-12-16 15:01:39  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Dow Jones Futures: Techs Signal Strong Open Again. Anthropic, Nvidia, Cloudflare Are Early Movers.
+2026-12-16 15:01:40  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash
+2026-12-16 15:01:40  MSFT Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?
+2026-12-16 15:01:40  AMZN Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | STMicroelectronics Wins Multibillion-Dollar Amazon AI Chip Deal
+2026-12-16 15:01:40  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Why Google and Meta’s Cloud Deals Set Up an Oracle Surge in 2027
+2026-12-16 15:01:41  TSLA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla Stock Rises on Major EU Breakthrough Across 27 Countries
+2026-12-16 15:01:41  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | ‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn
