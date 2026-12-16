@@ -187,3 +187,9 @@
 2026-12-14 10:48:00  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?
 2026-12-14 10:48:00  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst
 2026-12-15 08:08:07  Bot gestart
+2026-12-16 03:55:54  Bot gestart
+2026-12-16 03:55:55  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Dow Jones Futures: Techs Rise After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise
+2026-12-16 03:55:55  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Prediction: Nvidia Stock Will Recover Its October Record High by June 2028
+2026-12-16 03:55:55  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed
+2026-12-16 03:55:55  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?
+2026-12-16 03:55:56  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales
