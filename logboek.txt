@@ -218,3 +218,17 @@
 2026-12-17 03:24:46  NVDA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus
 2026-12-17 03:24:46  AVGO Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | UBS has strong words for Broadcom stock market investors
 2026-12-17 09:44:03  Bot gestart
+2026-12-17 16:25:11  Bot gestart
+2026-12-17 16:25:12  NVDA Negatief | sinds nieuws -0.5% | te laat: nee | Strategist buying Nvidia stock warns of a 5-year bear market
+2026-12-17 16:25:12  NVDA Positief | sinds nieuws -0.6% | te laat: nee | Jim Cramer: Make Jensen Huang Chief Scientist, Name a New CEO, and Nvidia Stock “Would Soar”
+2026-12-17 16:25:12  NVDA Positief | sinds nieuws -0.6% | te laat: nee | Astera Labs Soars 9% as Chip Rally Extends on Anthropic’s $17 Billion Nvidia Chip Debt Talks
+2026-12-17 16:25:12  NVDA Positief | sinds nieuws -1.2% | te laat: nee | Google’s TPU Beats Nvidia’s GB300 by Up to “3.24x the Tokens per Dollar,” per SemiAnalysis. Good News for Alphabet and Broadcom
+2026-12-17 16:25:13  AAPL Negatief | sinds nieuws +0.4% | te laat: nee | Apple Stock Sinks to Its Lowest Since September
+2026-12-17 16:25:13  AAPL Negatief | sinds nieuws +0.4% | te laat: nee | Micron's 2005 Apple Deal Preceded An 87% Fall
+2026-12-17 16:25:13  AAPL Positief | sinds nieuws +0.4% | te laat: nee | Could A Strong Dollar Cost Apple $16 Billion?
+2026-12-17 16:25:14  MSFT Negatief | sinds nieuws +0.2% | te laat: nee | Enterprise Data Loss Prevention Software Market Report 2026-2030 | Capitalize on 11.8% CAGR with Microsoft, Palo Alto Networks and CrowdStrike
+2026-12-17 16:25:14  MSFT Positief | sinds nieuws +3.6% | te laat: ja | Microsoft’s Copilot Reportedly Tops 80 Million Weekly Commercial Users, Double a Year Ago. Can It Pay for the AI Build?
+2026-12-17 16:25:14  AMZN Negatief | sinds nieuws +3.2% | te laat: nee | Bernstein Warns Amazon Stock Could Face a 600-Basis-Point AWS Growth Hit by 2027
+2026-12-17 16:25:15  META Positief | sinds nieuws +3.4% | te laat: ja | Meta Stock Rises as New Muse AI Agent Targets India's 500 Million WhatsApp Users
+2026-12-17 16:25:16  TSLA Negatief | sinds nieuws -0.3% | te laat: nee | Tesla faces Robotaxi setback with crash in Round Rock, Texas
+2026-12-17 16:25:16  TSLA Positief | sinds nieuws +4.1% | te laat: ja | Can Tesla Stock Jump 30%?
