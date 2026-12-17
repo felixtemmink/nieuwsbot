@@ -232,3 +232,11 @@
 2026-12-17 16:25:15  META Positief | sinds nieuws +3.4% | te laat: ja | Meta Stock Rises as New Muse AI Agent Targets India's 500 Million WhatsApp Users
 2026-12-17 16:25:16  TSLA Negatief | sinds nieuws -0.3% | te laat: nee | Tesla faces Robotaxi setback with crash in Round Rock, Texas
 2026-12-17 16:25:16  TSLA Positief | sinds nieuws +4.1% | te laat: ja | Can Tesla Stock Jump 30%?
+2026-12-17 20:53:53  Bot gestart
+2026-12-17 20:53:56  TSLA Positief | sinds nieuws -0.7% | te laat: nee | Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+2026-12-17 20:53:56  TSLA Positief | sinds nieuws -0.8% | te laat: nee | A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here’s How Much His Gain Has Grown
+2026-12-17 20:53:56  AVGO Positief | sinds nieuws +0.1% | te laat: nee | Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report “Not true”
+2026-12-17 20:53:57  AVGO Positief | sinds nieuws +0.3% | te laat: nee | Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17 20:53:57  AVGO Positief | sinds nieuws +0.3% | te laat: nee | Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally
+2026-12-17 20:53:57  AVGO Negatief | sinds nieuws +1.2% | te laat: nee | Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows
+2026-12-17 20:53:57  ASML Positief | sinds nieuws -0.6% | te laat: nee | ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs
