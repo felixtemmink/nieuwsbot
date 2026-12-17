@@ -240,3 +240,9 @@
 2026-12-17 20:53:57  AVGO Positief | sinds nieuws +0.3% | te laat: nee | Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally
 2026-12-17 20:53:57  AVGO Negatief | sinds nieuws +1.2% | te laat: nee | Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows
 2026-12-17 20:53:57  ASML Positief | sinds nieuws -0.6% | te laat: nee | ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs
+2026-12-18 00:19:59  Bot gestart
+2026-12-18 00:20:01  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Dow Jones Futures: Nasdaq, Nvidia Fly As  Palantir Leads New Buys; Micron Falls Late On Earnings
+2026-12-18 00:20:01  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?
+2026-12-18 00:20:01  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings
+2026-12-18 00:20:02  AAPL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound
+2026-12-18 00:20:02  META Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Meta Quest Expands 3D Film Offerings Via NBCU Partnership
