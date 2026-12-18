@@ -249,3 +249,6 @@
 2026-12-18 03:32:02  Bot gestart
 2026-12-18 03:32:03  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus
 2026-12-18 03:32:03  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Jim Cramer sends strong signal to Nvidia, SpaceX stock investors
+2026-12-18 09:42:37  Bot gestart
+2026-12-18 09:42:39  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | ‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move
+2026-12-18 09:42:39  AMZN Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | ‘Fewer Jobs, Less Tax Revenue, Higher Cost Of Living’: Anthony Pompliano Slams NYC Delivery Bill As Mamdani Celebrates Win Over Amazon
