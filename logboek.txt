@@ -265,3 +265,12 @@
 2026-12-18 16:23:49  JPM Negatief | sinds nieuws +0.9% | te laat: nee | AI Is Raising Fears Over The Encryption Protecting Bank Accounts. JPMorgan's Dimon Says It's Coming Soon.
 2026-12-18 16:23:49  JPM Negatief | sinds nieuws +0.9% | te laat: nee | Stellantis falls 5% as JPMorgan slashes target amid factory cuts, inventory glut
 2026-12-18 16:23:49  JPM Negatief | sinds nieuws +0.9% | te laat: nee | Stellantis Shares Fall 5% as JPMorgan Downgrades Stock and Cuts Price Target to €2
+2026-12-18 20:56:27  Bot gestart
+2026-12-18 20:56:29  NVDA Positief | sinds nieuws +0.2% | te laat: nee | Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points
+2026-12-18 20:56:29  NVDA Positief | sinds nieuws +0.2% | te laat: nee | Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground
+2026-12-18 20:56:30  AMZN Negatief | sinds nieuws +0.1% | te laat: nee | Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act
+2026-12-18 20:56:30  AMZN Positief | sinds nieuws +0.1% | te laat: nee | Amazon Risks Higher Delivery Costs After 41-8 New York Vote
+2026-12-18 20:56:31  META Positief | sinds nieuws -0.1% | te laat: nee | 3 AI Stocks Leading the Market Rebound (META, APP, ANET)
+2026-12-18 20:56:31  TSLA Negatief | sinds nieuws -0.0% | te laat: nee | Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?
+2026-12-18 20:56:31  TSLA Negatief | sinds nieuws -0.2% | te laat: nee | ‘No Demand… No Awareness’: Gary Black Has a Blunt Warning for Tesla Bulls Betting on Robotaxi
+2026-12-18 20:56:32  TSLA Positief | sinds nieuws -0.2% | te laat: nee | Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483
