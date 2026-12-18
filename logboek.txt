@@ -246,3 +246,6 @@
 2026-12-18 00:20:01  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings
 2026-12-18 00:20:02  AAPL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound
 2026-12-18 00:20:02  META Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Meta Quest Expands 3D Film Offerings Via NBCU Partnership
+2026-12-18 03:32:02  Bot gestart
+2026-12-18 03:32:03  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus
+2026-12-18 03:32:03  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Jim Cramer sends strong signal to Nvidia, SpaceX stock investors
