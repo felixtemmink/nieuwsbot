@@ -284,3 +284,7 @@
 2026-12-19 09:29:35  Bot gestart
 2026-12-19 15:32:53  Bot gestart
 2026-12-19 15:32:55  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week
+2026-12-19 19:46:03  Bot gestart
+2026-12-19 19:46:04  AMZN Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Jim Cramer cuts to the chase with Amazon stock investors
+2026-12-19 19:46:05  META Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | What Does Meta (META) Face From A New UK WhatsApp AI Probe?
+2026-12-19 19:46:05  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer
