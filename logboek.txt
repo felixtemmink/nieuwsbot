@@ -294,3 +294,5 @@
 2026-12-19 22:45:25  MSFT Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0
 2026-12-20 01:09:09  Bot gestart
 2026-12-20 05:57:34  Bot gestart
+2026-12-20 11:41:39  Bot gestart
+2026-12-20 11:41:40  JPM Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns More Cautious
