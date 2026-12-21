@@ -306,3 +306,9 @@
 2026-12-21 08:57:14  Bot gestart
 2026-12-21 08:57:15  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks
 2026-12-21 08:57:15  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | 'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing
+2026-12-21 18:45:37  Bot gestart
+2026-12-21 18:45:39  MSFT Negatief | sinds nieuws -0.6% | te laat: nee | Microsoft boss warns AI cyberattacks risk imposing a ‘permanent tax on the world’
+2026-12-21 18:45:40  AMZN Positief | sinds nieuws +0.2% | te laat: nee | Oklo Rises 4%, NuScale Up 0.5% as Amazon Backs 12-Reactor X-energy Plant at Vistra’s Beaver Valley
+2026-12-21 18:45:40  AMZN Negatief | sinds nieuws +0.1% | te laat: nee | Jeff Bezos calls AI a bubble as Amazon spends $77B in a quarter
+2026-12-21 18:45:41  META Positief | sinds nieuws -0.0% | te laat: nee | Meta (META) Approved a Stock With No Votes. Who Signed Off?
+2026-12-21 18:45:42  ASML Negatief | sinds nieuws -0.2% | te laat: nee | Wall Street Just Cut ASML’s Target But I’m Buying at $1,400 Because They’re Missing the 58% Upside Call Still Buried Inside
