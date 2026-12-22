@@ -324,3 +324,15 @@
 2026-12-22 12:59:18  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | LG Electronics broadens Google automotive software partnership
 2026-12-22 12:59:19  ASML Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | ASML Says MATCH Act Could Disrupt Chip Supply Chains As Shares Fall After House Vote
 2026-12-22 12:59:19  ASML Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | European stocks tick higher with gains broad-based despite ASML slide
+2026-12-22 20:08:40  Bot gestart
+2026-12-22 20:08:41  NVDA Negatief | sinds nieuws +0.4% | te laat: nee | Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight
+2026-12-22 20:08:41  NVDA Negatief | sinds nieuws -0.0% | te laat: nee | Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off
+2026-12-22 20:08:41  NVDA Negatief | sinds nieuws -0.0% | te laat: nee | Jensen Huang's Controversy Has Put Pressure on Nvidia. The Company's Credit Rating Sees a Downgrade.
+2026-12-22 20:08:41  NVDA Negatief | sinds nieuws -0.0% | te laat: nee | Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”
+2026-12-22 20:08:41  NVDA Negatief | sinds nieuws +0.5% | te laat: nee | Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street
+2026-12-22 20:08:42  AAPL Positief | sinds nieuws +0.2% | te laat: nee | Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle
+2026-12-22 20:08:42  MSFT Positief | sinds nieuws +0.3% | te laat: nee | Microsoft’s (MSFT) Sharp Surge Validates the Scale of AI Investments
+2026-12-22 20:08:42  GOOGL Positief | sinds nieuws +0.6% | te laat: nee | This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)
+2026-12-22 20:08:42  GOOGL Negatief | sinds nieuws +0.6% | te laat: nee | Former Google engineer stopped saving for retirement over AI doomsday fears — and 2 more just quit for the same reason
+2026-12-22 20:08:43  META Negatief | sinds nieuws +0.3% | te laat: nee | Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants
+2026-12-22 20:08:43  JPM Positief | sinds nieuws +0.3% | te laat: nee | JPMorgan Asset Management (Canada) Inc. Exchange Traded Funds 2026 Estimated Annual Reinvested Capital Gain Distributions
