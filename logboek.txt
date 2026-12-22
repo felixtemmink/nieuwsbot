@@ -317,3 +317,10 @@
 2026-12-22 05:27:43  Bot gestart
 2026-12-22 05:27:45  MSFT Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning
 2026-12-22 05:27:46  ASML Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact
+2026-12-22 12:59:15  Bot gestart
+2026-12-22 12:59:16  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Nvidia CEO Jensen Huang Sends Stark Year-End Message as Stock Sinks 24% YTD
+2026-12-22 12:59:17  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus
+2026-12-22 12:59:18  GOOGL Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Market Chatter: Spotify, Google, TikTok Under Investigation in Italy Over Unpaid VAT
+2026-12-22 12:59:18  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | LG Electronics broadens Google automotive software partnership
+2026-12-22 12:59:19  ASML Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | ASML Says MATCH Act Could Disrupt Chip Supply Chains As Shares Fall After House Vote
+2026-12-22 12:59:19  ASML Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | European stocks tick higher with gains broad-based despite ASML slide
