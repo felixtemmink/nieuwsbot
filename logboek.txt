@@ -359,3 +359,9 @@
 2026-12-23 18:48:50  AVGO Negatief | sinds nieuws -0.1% | te laat: nee | Broadcom (AVGO) After The House AI Chip Ban And $50 Billion Financing Exposure
 2026-12-23 18:48:50  ASML Negatief | sinds nieuws +0.5% | te laat: nee | ASML sends blunt warning as Congress targets its China business
 2026-12-23 18:48:50  JPM Positief | sinds nieuws +0.2% | te laat: nee | JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise?
+2026-12-23 23:18:47  Bot gestart
+2026-12-23 23:18:49  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | ‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades
+2026-12-23 23:18:49  NVDA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Anthropic or Nvidia: Which AI Stock Wins in 2027?
+2026-12-23 23:18:50  AVGO Positief | sinds nieuws +0.2% (beurs dicht) | te laat: nee | Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast
+2026-12-23 23:18:50  AVGO Positief | sinds nieuws +0.8% (beurs dicht) | te laat: nee | Morgan Stanley sends strong signal to Broadcom stock investors
+2026-12-23 23:18:51  ASML Positief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | ASML Stock Edges Higher; Customers in China Took 23% of Its System Sales
