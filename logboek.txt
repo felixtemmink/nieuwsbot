@@ -346,3 +346,16 @@
 2026-12-23 04:41:48  NVDA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound
 2026-12-23 11:57:48  Bot gestart
 2026-12-23 11:57:50  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally
+2026-12-23 18:48:47  Bot gestart
+2026-12-23 18:48:48  NVDA Positief | sinds nieuws +0.0% | te laat: nee | NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues
+2026-12-23 18:48:48  AAPL Positief | sinds nieuws +0.1% | te laat: nee | Apple Stock Leads the Magnificent Seven With a 26% Gain. Memory Costs Are Next
+2026-12-23 18:48:48  AAPL Negatief | sinds nieuws +0.0% | te laat: nee | DELL's PC Growth Faces Pressure From Apple and HP: What's Ahead?
+2026-12-23 18:48:49  MSFT Negatief | sinds nieuws +0.4% | te laat: nee | Enterprise Data Loss Prevention Product Market Forecast to Grow from $4.28 Billion (2026) to $6.91 Billion by 2030, Profiling Microsoft, Palo Alto Networks, Fortinet & Other Key Players
+2026-12-23 18:48:49  META Negatief | sinds nieuws +0.5% | te laat: nee | Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+2026-12-23 18:48:49  TSLA Negatief | sinds nieuws +0.6% | te laat: nee | Tesla Stock Struggles to Reclaim $400 as Legal Risks and Delivery Fears Mount
+2026-12-23 18:48:50  TSLA Negatief | sinds nieuws +1.3% | te laat: nee | Musk Calls Cybercab “Something Special.” Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date
+2026-12-23 18:48:50  TSLA Positief | sinds nieuws +2.0% | te laat: nee | Tesla Bulls Spread “the Myth” That Robotaxis Beat Uber on Cost, per Gary Black. Who’s Right?
+2026-12-23 18:48:50  TSLA Positief | sinds nieuws +1.6% | te laat: nee | Tesla Europe Sales Soar 140%
+2026-12-23 18:48:50  AVGO Negatief | sinds nieuws -0.1% | te laat: nee | Broadcom (AVGO) After The House AI Chip Ban And $50 Billion Financing Exposure
+2026-12-23 18:48:50  ASML Negatief | sinds nieuws +0.5% | te laat: nee | ASML sends blunt warning as Congress targets its China business
+2026-12-23 18:48:50  JPM Positief | sinds nieuws +0.2% | te laat: nee | JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise?
