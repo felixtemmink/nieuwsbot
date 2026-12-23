@@ -342,3 +342,5 @@
 2026-12-23 00:48:54  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut
 2026-12-23 00:48:55  AMZN Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Amazon (AMZN) Ascends While Market Falls: Some Facts to Note
 2026-12-23 00:48:55  GOOGL Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working
+2026-12-23 04:41:47  Bot gestart
+2026-12-23 04:41:48  NVDA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound
