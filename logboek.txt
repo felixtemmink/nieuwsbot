@@ -371,3 +371,11 @@
 2026-12-24 03:48:19  NVDA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B
 2026-12-24 10:31:30  Bot gestart
 2026-12-24 10:31:31  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Could Nvidia Stock Really Fall to $62 a Share?
+2026-12-24 17:49:33  Bot gestart
+2026-12-24 17:49:35  NVDA Positief | sinds nieuws -0.6% | te laat: nee | Nvidia's 2026: A roller coaster of record highs and damaging lows
+2026-12-24 17:49:35  AAPL Negatief | sinds nieuws +0.7% | te laat: nee | Jim Cramer: Lower DRAM Prices “Would Really Help” Apple. Micron Owners Are Rooting for the Opposite
+2026-12-24 17:49:35  AMZN Negatief | sinds nieuws +0.2% | te laat: nee | Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic
+2026-12-24 17:49:36  GOOGL Positief | sinds nieuws -0.1% | te laat: nee | Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High
+2026-12-24 17:49:36  META Negatief | sinds nieuws -0.8% | te laat: nee | Rapid Consumer Adoption of Muse AI Assistant Eases Meta Platforms’ (META) Profitability Concerns
+2026-12-24 17:49:36  META Negatief | sinds nieuws +1.0% | te laat: nee | Dutch court bans Meta smart glasses sales over privacy and AI data concerns
+2026-12-24 17:49:36  AVGO Negatief | sinds nieuws -0.0% | te laat: nee | ‘Broadcom Is a Natural Winner as NVIDIA’s Reign Fades,’ Says Michael Burry. The Stock Is Up 28% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in AVGO
