@@ -382,3 +382,5 @@
 2026-12-24 22:42:05  Bot gestart
 2026-12-24 22:42:06  NVDA Negatief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price
 2026-12-24 22:42:06  NVDA Positief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027
+2026-12-25 02:53:43  Bot gestart
+2026-12-25 02:53:45  AMZN Negatief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Amazon, Walmart, Netflix forced to drop endless AI customer calls
