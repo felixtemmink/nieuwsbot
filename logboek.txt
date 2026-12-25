@@ -387,3 +387,6 @@
 2026-12-25 09:31:35  Bot gestart
 2026-12-25 16:56:48  Bot gestart
 2026-12-25 16:56:50  GOOGL Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | NIQ Q3: Google Partnership and a New Buyback
+2026-12-25 22:12:25  Bot gestart
+2026-12-25 22:12:26  NVDA Positief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia
+2026-12-25 22:12:27  MSFT Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?
