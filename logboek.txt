@@ -408,3 +408,8 @@
 2026-12-28 04:22:53  NVDA Positief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain
 2026-12-28 13:03:05  Bot gestart
 2026-12-28 13:03:06  NVDA Negatief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s China Sales Aren’t Coming Back
+2026-12-28 23:20:00  Bot gestart
+2026-12-28 23:20:01  NVDA Positief | sinds nieuws +0.6% (beurs dicht) | te laat: nee | NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally
+2026-12-28 23:20:02  MSFT Negatief | sinds nieuws -0.2% (beurs dicht) | te laat: nee | Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears
+2026-12-28 23:20:02  TSLA Negatief | sinds nieuws +0.4% (beurs dicht) | te laat: nee | Tesla (TSLA) Sentiment Weakens on Pricing Pressure and Chinese EV Rivalry
+2026-12-28 23:20:02  AVGO Positief | sinds nieuws +0.8% (beurs dicht) | te laat: nee | What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?
