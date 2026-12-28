@@ -404,3 +404,5 @@
 2026-12-28 00:41:47  Bot gestart
 2026-12-28 00:41:49  MSFT Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion
 2026-12-28 00:41:50  GOOGL Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street
+2026-12-28 04:22:52  Bot gestart
+2026-12-28 04:22:53  NVDA Positief | sinds nieuws -0.1% (beurs dicht) | te laat: nee | Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain
