@@ -415,3 +415,8 @@
 2026-12-28 23:20:02  AVGO Positief | sinds nieuws +0.8% (beurs dicht) | te laat: nee | What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?
 2026-12-29 05:16:57  Bot gestart
 2026-12-29 05:16:59  AAPL Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist
+2026-12-29 13:49:32  Bot gestart
+2026-12-29 13:49:33  MSFT Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Microsoft CEO Satya Nadella Warns of Growing Global AI Risks
+2026-12-29 13:49:34  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | US dramatically expands Tesla door handle investigation to include all five models
+2026-12-29 13:49:34  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles
+2026-12-29 13:49:34  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions
