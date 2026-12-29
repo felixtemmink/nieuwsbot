@@ -420,3 +420,9 @@
 2026-12-29 13:49:34  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | US dramatically expands Tesla door handle investigation to include all five models
 2026-12-29 13:49:34  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles
 2026-12-29 13:49:34  TSLA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions
+2026-12-29 21:31:06  Bot gestart
+2026-12-29 21:31:07  NVDA Positief | sinds nieuws +0.2% | te laat: nee | Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout
+2026-12-29 21:31:07  NVDA Negatief | sinds nieuws +0.3% | te laat: nee | Michael Burry Sends a Chilling Warning for Nvidia Stock Investors
+2026-12-29 21:31:07  MSFT Negatief | sinds nieuws +0.2% | te laat: nee | How Deep Could Microsoft Stock's Next Fall Go?
+2026-12-29 21:31:08  TSLA Negatief | sinds nieuws -0.1% | te laat: nee | Tesla Door-Handle Probe Grows to 3.7 Million Vehicles From 174,000
+2026-12-29 21:31:08  TSLA Negatief | sinds nieuws -0.2% | te laat: nee | Tesla Has Started 3 Years in a Row With a Brutal Drop: Why Bulls Buy the Dip
