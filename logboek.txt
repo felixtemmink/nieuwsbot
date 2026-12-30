@@ -433,3 +433,11 @@
 2026-12-30 09:32:52  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump
 2026-12-30 09:32:52  NVDA Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES
 2026-12-30 09:32:53  GOOGL Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher
+2026-12-30 17:28:45  Bot gestart
+2026-12-30 17:28:47  MSFT Negatief | sinds nieuws -0.2% | te laat: nee | How Far Could Microsoft Stock Fall Next Year?
+2026-12-30 17:28:47  GOOGL Positief | sinds nieuws -0.6% | te laat: nee | Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google’s Gemini Code
+2026-12-30 17:28:48  META Negatief | sinds nieuws -0.8% | te laat: nee | Meta Canceled 6,000 Open Roles on Top of 8,000 Layoffs as AI Replaces Hiring. That’s Great News for Meta’s Margins
+2026-12-30 17:28:48  TSLA Negatief | sinds nieuws +0.1% | te laat: nee | Tesla is headed for its biggest annual stock decline since 2022
+2026-12-30 17:28:49  TSLA Negatief | sinds nieuws +0.3% | te laat: nee | Tesla Faces Potential Recall of 3.7 Million Vehicles
+2026-12-30 17:28:49  AVGO Positief | sinds nieuws -0.5% | te laat: nee | Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction
+2026-12-30 17:28:50  ASML Positief | sinds nieuws -0.4% | te laat: nee | SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output
