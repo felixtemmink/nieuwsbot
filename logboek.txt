@@ -441,3 +441,8 @@
 2026-12-30 17:28:49  TSLA Negatief | sinds nieuws +0.3% | te laat: nee | Tesla Faces Potential Recall of 3.7 Million Vehicles
 2026-12-30 17:28:49  AVGO Positief | sinds nieuws -0.5% | te laat: nee | Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction
 2026-12-30 17:28:50  ASML Positief | sinds nieuws -0.4% | te laat: nee | SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output
+2026-12-30 23:22:47  Bot gestart
+2026-12-30 23:22:49  GOOGL Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Okta Stock Rises 8.5% as Google Breach Puts Employee Logins in Focus
+2026-12-30 23:22:49  GOOGL Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Musk Says Grok 4.8 Beats Neon on “Several Benchmarks.” Alphabet’s AI Lead Looks Thinner Than It Did
+2026-12-30 23:22:49  TSLA Positief | sinds nieuws +0.3% (beurs dicht) | te laat: nee | Musk: “Tesla Shanghai Is Incredible.” It Built 1 Million Cars in 2026, and a Record Year Is in Reach
+2026-12-30 23:22:49  ASML Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028
