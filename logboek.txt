@@ -446,3 +446,5 @@
 2026-12-30 23:22:49  GOOGL Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Musk Says Grok 4.8 Beats Neon on “Several Benchmarks.” Alphabet’s AI Lead Looks Thinner Than It Did
 2026-12-30 23:22:49  TSLA Positief | sinds nieuws +0.3% (beurs dicht) | te laat: nee | Musk: “Tesla Shanghai Is Incredible.” It Built 1 Million Cars in 2026, and a Record Year Is in Reach
 2026-12-30 23:22:49  ASML Positief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028
+2026-12-31 03:52:49  Bot gestart
+2026-12-31 03:52:50  NVDA Negatief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Elon Musk’s Nvidia post misses a big 2027 stock warning
