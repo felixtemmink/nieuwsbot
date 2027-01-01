@@ -467,3 +467,5 @@
 2027-01-01 04:36:59  Bot gestart
 2027-01-01 04:37:01  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning
 2027-01-01 12:50:30  Bot gestart
+2027-01-01 20:10:08  Bot gestart
+2027-01-01 20:10:11  AVGO Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP
