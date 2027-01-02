@@ -474,3 +474,6 @@
 2027-01-02 01:43:36  NVDA Negatief | sinds nieuws -0.0% (beurs dicht) | te laat: nee | Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson
 2027-01-02 08:15:08  Bot gestart
 2027-01-02 15:39:10  Bot gestart
+2027-01-02 20:40:07  Bot gestart
+2027-01-02 20:40:10  TSLA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla Investors Got a Record Quarter. Will It Lift the Stock Price?
+2027-01-02 20:40:10  TSLA Positief | sinds nieuws +0.0% (beurs dicht) | te laat: nee | Tesla says sold record number of vehicles worldwide in 2026
